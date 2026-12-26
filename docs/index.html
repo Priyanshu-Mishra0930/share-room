@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114"><title>ShareRoom — Share your screen. Nothing else.</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="home-page">
+  <main class="home-shell">
+    <a class="brand" href="./" aria-label="ShareRoom home"><span class="brand-mark">S</span> ShareRoom</a>
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> PRIVATE SCREEN SHARING</div>
+      <h1>Share your screen.<br><span>Nothing else.</span></h1>
+      <p class="hero-copy">A simple room for sharing what’s on your screen. No account, no camera, no clutter.</p>
+      <div class="home-card">
+        <button class="button button-primary button-wide" id="create-room" type="button"><span class="button-icon">＋</span> Create a room</button>
+        <div class="divider"><span></span><i>or join with a code</i><span></span></div>
+        <form id="join-form" class="join-form">
+          <label class="sr-only" for="room-code">Room code</label>
+          <input id="room-code" name="code" type="text" placeholder="Enter room code" maxlength="6" autocomplete="off" autocapitalize="characters" spellcheck="false">
+          <button class="button button-secondary" type="submit">Join room <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="form-error" id="home-error" role="alert"></p>
+      </div>
+      <div class="trust-row"><span>◉ No account</span><span>◉ No camera</span><span>◉ No installation</span></div>
+    </section>
+    <footer class="home-footer"><span>ShareRoom</span><span>Just you and your screen.</span></footer>
+  </main>
+  <script src="./js/config.js"></script>
+  <script src="./js/home.js"></script>
+</body>
+</html>

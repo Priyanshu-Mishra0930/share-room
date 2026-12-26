@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114"><title>ShareRoom room</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body class="room-page">
+  <header class="room-header">
+    <a class="brand" href="./"><span class="brand-mark">S</span> ShareRoom</a>
+    <div class="room-meta"><div class="room-code-wrap"><span class="meta-label">ROOM CODE</span><strong id="room-code"></strong><button class="icon-button copy-button" id="copy-code" title="Copy room link" aria-label="Copy room link">▢</button></div><span class="meta-divider"></span><div class="participant-meta"><span class="people-icon">●</span><strong id="participant-count">1</strong><span>here</span></div></div>
+  </header>
+  <main class="room-main">
+      <div class="room-heading"><div><div class="eyebrow">YOUR SHARE ROOM</div><h1>Room <span id="heading-code"></span></h1></div><div class="status-pill" id="status-pill"><span class="status-dot"></span><span id="status-text">Waiting</span></div></div>
+    <section class="stage" id="stage">
+      <video id="screen-video" autoplay playsinline muted></video>
+      <div class="stage-empty" id="stage-empty"><div class="screen-glyph"><span></span><i></i></div><h2 id="stage-title">Waiting for a screen</h2><p id="stage-copy">Start sharing to let everyone in this room watch.</p></div>
+      <button class="fullscreen-button icon-button" id="fullscreen" type="button" aria-label="Enter fullscreen" title="Enter fullscreen">⛶</button>
+      <button class="audio-badge" id="audio-badge" type="button" aria-pressed="false" hidden>♫ Turn audio on</button>
+    </section>
+    <section class="control-row">
+      <div class="share-info"><span class="control-orb">⌁</span><div><strong id="control-title">Ready when you are</strong><span id="control-copy">Your camera is never accessed.</span></div></div>
+      <button class="button button-primary share-button" id="share-button" type="button"><span class="share-button-icon">◉</span><span id="share-button-text">Start sharing</span></button>
+    </section>
+    <p class="room-error" id="room-error" role="alert"></p>
+  </main>
+  <footer class="room-footer"><a href="./">← Leave room</a><span>ShareRoom <b>·</b> No account. No camera. No installation.</span></footer>
+  <script src="https://cdn.socket.io/4.7.5/socket.io.min.js" crossorigin="anonymous"></script>
+  <script src="./js/config.js"></script>
+  <script src="./js/room.js"></script>
+</body>
+</html>
